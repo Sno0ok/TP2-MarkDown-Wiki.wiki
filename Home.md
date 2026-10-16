@@ -5,7 +5,7 @@ Le **[[blackjack]]** est un évolution du jeu de carte 31. Il est arrivée en Fr
 ### But Du Jeu
 La partie oppose individuellement chaque joueur à la banque. Le but est de battre le [croupier](https://fr.wikipedia.org/wiki/Croupier) sans dépasser le score de 21. Dès qu'un joueur fait plus que 21, on dit qu'il « brûle » et il perd sa mise initiale. 
 
-Les valeurs des cartes sont les suivantes :
+_Les valeurs des cartes sont les suivantes :_
 
  * de 2 à 9 : valeur nominale de la carte ;
  * de 10 au roi (surnommées « bûche ») : 10 points ;
