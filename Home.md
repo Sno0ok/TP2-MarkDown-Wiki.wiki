@@ -12,3 +12,13 @@ Les valeurs des cartes sont les suivantes :
  * as : 1 ou 11 points (au choix du joueur).
 
 Un blackjack est la situation où le joueur reçoit, dès le début du jeu, un as et une bûche. Si le joueur atteint 21 points avec plus de deux cartes, on compte 21 points et non blackjack.
+
+| Black Jack                                                                                                      |
+|---------------------------------------------------------------------------------------------------------------------|
+|<img width="250" height="376" alt="image" src="https://github.com/user-attachments/assets/9e5db188-b7cc-48d4-a9f9-e8b4ae68e0d0" /> |
+| Autres Nom          :   Black Jack, Black-Jack, Vingt-et-un                                                     |
+| Date de 1er édition :   Fin du XVIIIe siècle                |
+| Format              :   Jeu de cartes                            |
+| Mécanisme           :   Combinaison de cartes                                                                   |
+| Joueur(s)           :   1 à 7                                                                                   |
+| Âge                 :   À partir de 18 ans                                                                      
