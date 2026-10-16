@@ -38,3 +38,7 @@ int main()
     return 0;
 }
 ```
+
+- [x] blackjack
+- [ ] hello world
+- [ ] Github
