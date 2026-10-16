@@ -45,15 +45,7 @@ Dans un casino, les joueurs misent de l'argent sur différents jeux. On échange
 ----
 
 <syntaxhighlight lang="cpp">
-#include <iostream>
-
-using namespace std;
-
-int main()
-{
-    cout << "La maison gagne toujours !" << endl;
-    return 0;
-}
+cout << "Bonjour" << endl;
 </syntaxhighlight>
 
 * ☑ casino
