@@ -27,7 +27,7 @@ Dans un casino, les joueurs misent de l'argent sur différents jeux. On échange
 {| class="wikitable"
 ! Casino
 |-
-| [[Fichier:Casino.jpg|250px]]
+| <img width="1024" height="572" alt="image" src="https://github.com/user-attachments/assets/fa2af456-8797-480b-aeca-f5020a90e760" />
 |-
 | '''Autres noms''' : Maison de jeux, Salle de jeux
 |-
