@@ -22,3 +22,16 @@ Un blackjack est la situation où le joueur reçoit, dès le début du jeu, un a
 | Mécanisme           :   Combinaison de cartes                                                                   |
 | Joueur(s)           :   1 à 7                                                                                   |
 | Âge                 :   À partir de 18 ans                                                                      
+
+
+```cpp
+#include <iostream>
+
+using namespace std;
+
+int main()
+{
+    cout << "Hello World!" << endl;
+    return 0;
+}
+```
