@@ -1,44 +1,61 @@
-# Bonjour bienvenue sur cette présentation du **[[BlackJack]]**
+= Bonjour et bienvenue sur cette présentation du '''Casino''' =
 
-Le **[[blackjack]]** est un évolution du jeu de carte 31. Il est arrivée en France a la fin du 18ème siècle 
+== L'histoire du Casino ==
 
-### But Du Jeu
-La partie oppose individuellement chaque joueur à la banque. Le but est de battre le [croupier](https://fr.wikipedia.org/wiki/Croupier) sans dépasser le score de 21. Dès qu'un joueur fait plus que 21, on dit qu'il « brûle » et il perd sa mise initiale. 
+Le mot '''casino''' vient de l'italien et veut dire « petite maison ». À l'origine, c'était un petit pavillon où les gens se retrouvaient pour se détendre, écouter de la musique ou jouer.
 
-_Les valeurs des cartes sont les suivantes :_
+Le premier vrai casino ouvert au public est le '''Ridotto''', à Venise, en 1638. La ville voulait encadrer les jeux d'argent pendant la période du carnaval. Il a fermé en 1774, car trop de nobles s'y ruinaient !
 
- * de 2 à 9 : valeur nominale de la carte ;
- * de 10 au roi (surnommées « bûche ») : 10 points ;
- * as : 1 ou 11 points (au choix du joueur).
+En France, les casinos se développent surtout au XIXe siècle dans les villes thermales et au bord de la mer, là où les gens riches venaient passer leurs vacances. En 1863, le célèbre '''casino de Monte-Carlo''' ouvre à Monaco et devient vite l'un des plus connus au monde.
 
-Un blackjack est la situation où le joueur reçoit, dès le début du jeu, un as et une bûche. Si le joueur atteint 21 points avec plus de deux cartes, on compte 21 points et non blackjack.
+Au XXe siècle, c'est au tour des États-Unis. En 1931, le Nevada autorise les jeux d'argent et '''Las Vegas''' se transforme peu à peu en capitale mondiale du jeu, avec ses hôtels géants et ses néons.
 
-___
+=== Comment ça marche ? ===
+Dans un casino, les joueurs misent de l'argent sur différents jeux. On échange d'abord son argent contre des '''jetons''', puis on peut jouer aux tables ou aux machines. Les parties de table sont gérées par un [https://fr.wikipedia.org/wiki/Croupier croupier].
 
-| Black Jack                                                                                                      |
-|---------------------------------------------------------------------------------------------------------------------|
-|<img width="250" height="376" alt="image" src="https://github.com/user-attachments/assets/9e5db188-b7cc-48d4-a9f9-e8b4ae68e0d0" /> |
-| Autres Nom          :   Black Jack, Black-Jack, Vingt-et-un                                                     |
-| Date de 1er édition :   Fin du XVIIIe siècle                |
-| Format              :   Jeu de cartes                            |
-| Mécanisme           :   Combinaison de cartes                                                                   |
-| Joueur(s)           :   1 à 7                                                                                   |
-| Âge                 :   À partir de 18 ans                                                                      
+''Les principaux jeux qu'on y trouve :''
 
-___
+* les machines à sous : on tire le levier (ou on appuie sur un bouton) et on espère aligner les bons symboles ;
+* la roulette : on parie sur le numéro ou la couleur où la bille va s'arrêter ;
+* le [[blackjack]] : on doit battre le croupier sans dépasser 21 ;
+* le poker : on joue contre les autres joueurs, pas contre la banque.
 
-```cpp
+À savoir : les jeux sont conçus pour que le casino gagne toujours un peu sur le long terme. C'est ce qu'on appelle l'avantage de la maison.
+
+----
+
+{| class="wikitable"
+! Casino
+|-
+| [[Fichier:Casino.jpg|250px]]
+|-
+| '''Autres noms''' : Maison de jeux, Salle de jeux
+|-
+| '''Premier casino''' : Le Ridotto, Venise (1638)
+|-
+| '''Type''' : Établissement de jeux d'argent
+|-
+| '''Jeux''' : Machines à sous, roulette, blackjack, poker
+|-
+| '''Casinos célèbres''' : Monte-Carlo, Las Vegas, Macao
+|-
+| '''Âge''' : À partir de 18 ans
+|}
+
+----
+
+<syntaxhighlight lang="cpp">
 #include <iostream>
 
 using namespace std;
 
 int main()
 {
-    cout << "Hello World!" << endl;
+    cout << "La maison gagne toujours !" << endl;
     return 0;
 }
-```
+</syntaxhighlight>
 
-- [x] blackjack
-- [ ] hello world
-- [ ] Github
+* ☑ casino
+* ☐ hello world
+* ☐ Github
