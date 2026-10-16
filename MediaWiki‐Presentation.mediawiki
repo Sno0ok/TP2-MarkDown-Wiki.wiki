@@ -17,7 +17,7 @@ Dans un casino, les joueurs misent de l'argent sur différents jeux. On échange
 
 * les machines à sous : on tire le levier (ou on appuie sur un bouton) et on espère aligner les bons symboles ;
 * la roulette : on parie sur le numéro ou la couleur où la bille va s'arrêter ;
-* le [[blackjack]] : on doit battre le croupier sans dépasser 21 ;
+* le [[https://github.com/Sno0ok/TP2-MarkDown-Wiki/blob/main/README.md blackjack]] : on doit battre le croupier sans dépasser 21 ;
 * le poker : on joue contre les autres joueurs, pas contre la banque.
 
 À savoir : les jeux sont conçus pour que le casino gagne toujours un peu sur le long terme. C'est ce qu'on appelle l'avantage de la maison.
